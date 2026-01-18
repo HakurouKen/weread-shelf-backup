@@ -156,6 +156,15 @@ npm run format:check   # Check formatting without modifying
 
 项目使用 Prettier 进行代码格式化，配置在 `package.json` 中。详见 [AGENTS.md](./AGENTS.md)。
 
+### Git Hooks
+
+项目配置了 **lint-staged** 和 **husky**，在提交代码时自动格式化修改的 TypeScript 文件：
+
+```bash
+pnpm add -D lint-staged husky
+npx husky init
+```
+
 ## 许可
 
 本项目仅供个人学习使用，请遵守微信读书服务条款。
