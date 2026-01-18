@@ -1,0 +1,44 @@
+{
+  "name": "weread-shelf-backup",
+  "version": "0.0.0",
+  "private": true,
+  "description": "微信读书书架备份工具",
+  "scripts": {
+    "build": "tsdown",
+    "build:watch": "tsdown --watch",
+    "dev": "tsdown --watch",
+    "clean": "rimraf dist",
+    "format": "prettier --write src/*.ts",
+    "format:check": "prettier --check src/*.ts",
+    "prepare": "husky"
+  },
+  "keywords": [
+    "weread",
+    "backup",
+    "bookshelf"
+  ],
+  "author": "",
+  "license": "MIT",
+  "prettier": {
+    "semi": true,
+    "singleQuote": true,
+    "tabWidth": 2,
+    "useTabs": false,
+    "trailingComma": "es5",
+    "printWidth": 100,
+    "arrowParens": "always",
+    "endOfLine": "lf",
+    "bracketSpacing": true
+  },
+  "lint-staged": {
+    "src/*.ts": "prettier --write"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.8.0",
+    "rimraf": "^6.1.2",
+    "tsdown": "0.20.0-beta.3",
+    "typescript": "^5.0.0"
+  }
+}
